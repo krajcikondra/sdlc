@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "krajcik-sdlc",
+  "description": "AI tools for the whole software development life cycle: analysis, development, code review and testing. Install only the ones you need.",
+  "owner": { "name": "Ondřej Krajčík", "url": "https://github.com/krajcikondra" },
+  "plugins": [
+    {
+      "name": "uat",
+      "description": "AI acceptance tester: Claude clicks through your web app in a headless browser by your test scenarios, with a live dashboard and an HTML report.",
+      "category": "testing",
+      "source": { "source": "github", "repo": "krajcikondra/krajcik-sdlc-uat" },
+      "homepage": "https://github.com/krajcikondra/krajcik-sdlc-uat"
+    }
+  ]
+}
