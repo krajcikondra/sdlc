@@ -8,8 +8,8 @@
       "name": "uat",
       "description": "AI acceptance tester: Claude clicks through your web app in a headless browser by your test scenarios, with a live dashboard and an HTML report.",
       "category": "testing",
-      "source": { "source": "github", "repo": "krajcikondra/krajcik-sdlc-uat" },
-      "homepage": "https://github.com/krajcikondra/krajcik-sdlc-uat"
+      "source": { "source": "github", "repo": "krajcikondra/sdlc-uat" },
+      "homepage": "https://github.com/krajcikondra/sdlc-uat"
     }
   ]
 }

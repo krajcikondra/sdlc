@@ -5,7 +5,7 @@ Each tool is its own plugin in its own repository: install only the ones you nee
 
 | Plugin | Stage | What it does | Status |
 |---|---|---|---|
-| [`uat`](https://github.com/krajcikondra/krajcik-sdlc-uat) | Testing | Clicks through your web app in a headless browser by your acceptance scenarios, live dashboard and HTML report | available |
+| [`uat`](https://github.com/krajcikondra/sdlc-uat) | Testing | Clicks through your web app in a headless browser by your acceptance scenarios, live dashboard and HTML report | available |
 | `analysis` | Analysis | Turns a request into a specification with acceptance criteria | planned |
 | `dev` | Development | Implements a task from its specification | planned |
 | `review` | Code review | Reviews a branch or pull request against your rules | planned |
